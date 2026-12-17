@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velvet Kiss — Luxury Lip Care by Engineer Sadiq Sawdatu Abdul-Rahman</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{ --bg:#fff6fb; --card:#ffffff; --text:#2b1220; --muted:#7a5a6d; --pink:#e7549a; --purple:#8b5cf6; --line:#f3d1e3; --shadow:0 15px 40px rgba(231,84,154,.14); }
+body.dark{ --bg:#140a12; --card:#221220; --text:#fff0f7; --muted:#c9a8bc; --line:#3d2235; --shadow:0 15px 40px rgba(0,0,0,.5); }
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:var(--bg);color:var(--text);transition:.3s}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 5%;background:rgba(255,246,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body.dark nav{background:rgba(20,10,18,.92)}
+.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:800}.logo span{color:var(--pink)}
+.nav-links{display:flex;gap:26px;font-weight:500;font-size:14px}.nav-links a:hover{color:var(--pink)}
+.btn{padding:11px 20px;border-radius:999px;border:none;cursor:pointer;font-weight:600;font-size:14px}
+.btn-pink{background:linear-gradient(135deg,var(--pink),var(--purple));color:white;box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.toggle{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:18px}
+.hero{padding:60px 5% 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;max-width:1200px;margin:auto}
+.badge{display:inline-block;background:#ffe0ef;color:#c2185b;padding:7px 14px;border-radius:999px;font-size:12px;font-weight:600}
+body.dark .badge{background:#3a1a2e;color:#ff8fc0}
+.hero h1{font-family:'Playfair Display',serif;font-size:58px;line-height:1.05;margin:18px 0 16px}.hero h1 i{color:var(--pink)}
+.hero p{color:var(--muted);line-height:1.7;max-width:520px}
+.hero-btns{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.stats{display:flex;gap:28px;margin-top:32px}.stats b{font-size:22px;display:block}.stats span{color:var(--muted);font-size:13px}
+.hero-card{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);position:relative;min-height:380px}
+.hero-card img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),transparent 55%);display:flex;flex-direction:column;justify-content:flex-end;padding:24px;color:white}
+.hero-overlay h3{font-family:'Playfair Display',serif;font-size:30px}
+.price-tag{background:white;color:#2b1220;padding:13px 16px;border-radius:16px;display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+section{max-width:1200px;margin:auto;padding:50px 5%}
+.section-head{text-align:center;max-width:600px;margin:0 auto 32px}.section-head h2{font-family:'Playfair Display',serif;font-size:38px}.section-head p{color:var(--muted);margin-top:10px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transition:.2s}.card:hover{transform:translateY(-5px)}
+.card-img{height:230px;overflow:hidden;position:relative}.card-img img{width:100%;height:100%;object-fit:cover;transition:.4s}.card:hover .card-img img{transform:scale(1.07)}
+.tag{position:absolute;top:12px;left:12px;background:white;color:#c2185b;font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px}
+.card-body{padding:18px}.card-body h3{font-size:17px}.card-body p{color:var(--muted);font-size:13px;line-height:1.6;margin:8px 0 12px;min-height:60px}
+.card-foot{display:flex;justify-content:space-between;align-items:center}.price{font-weight:700;font-size:18px;color:var(--pink)}
+.add{padding:9px 14px;border-radius:999px;border:none;background:var(--text);color:var(--bg);cursor:pointer;font-weight:600;font-size:13px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about-box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;overflow:hidden}.about-box img{width:100%;height:220px;object-fit:cover;border-radius:16px;margin-bottom:16px}
+.about-box h3{font-family:'Playfair Display',serif;font-size:26px;margin-bottom:12px}.about-box p{color:var(--muted);line-height:1.7;font-size:14px;margin-bottom:12px}
+.founder{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,#fff0f7,#f3e8ff);border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:10px}
+body.dark .founder{background:#2a1830}
+.founder-avatar{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--purple));display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0;overflow:hidden}
+.founder-avatar img{width:100%;height:100%;object-fit:cover}
+.form-wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.form-card,.info-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+label{font-size:13px;font-weight:600;display:block;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);outline:none}
+.cart-line{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.total{display:flex;justify-content:space-between;font-weight:700;margin:14px 0;font-size:18px}
+footer{text-align:center;padding:30px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#111;color:white;padding:13px 20px;border-radius:999px;display:none;z-index:100}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.socials a{padding:9px 14px;border-radius:999px;border:1px solid var(--line);font-size:13px;font-weight:600}
+@media(max-width:900px){.hero,.about,.form-wrap{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.hero h1{font-size:42px}.nav-links{display:none}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">Velvet<span>Kiss</span> 💋</div>
+  <div class="nav-links"><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About Us</a><a href="#order">Order</a></div>
+  <div style="display:flex;gap:10px;align-items:center"><button class="toggle" onclick="toggleTheme()" id="themeBtn">🌙</button><button class="btn btn-pink" onclick="scrollToOrder()">Shop Now →</button></div>
+</nav>
+
+<header class="hero" id="home">
+  <div>
+    <span class="badge">✨ LUXURY LIP CARE • FOUNDED BY ENGINEER SADIQ SAWDA TU ABDUL-RAHMAN</span>
+    <h1>Lips that feel<br>like <i>Velvet.</i><br>Kiss that lasts.</h1>
+    <p>Hydrating glosses, nourishing scrubs and butters made for soft, plump, healthy lips. No cracking. No dryness. Just smooth, glossy confidence.</p>
+    <div class="hero-btns"><button class="btn btn-pink" onclick="scrollToOrder()">Shop Bestsellers →</button><button class="btn btn-ghost" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">View Products</button></div>
+    <div class="stats"><div><b>500+</b><span>Happy Customers</span></div><div><b>4.9 ★</b><span>Average Rating</span></div><div><b>100%</b><span>Natural Oils</span></div></div>
+    <div class="socials"><a href="https://wa.me/233534563891" target="_blank">💬 WhatsApp Us</a><a href="https://instagram.com/sawdat.sa" target="_blank">📸 @sawdat.sa</a><a href="mailto:blaqashsar18@gmail.com">📧 Email Us</a></div>
+  </div>
+  <div class="hero-card">
+    <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=900&q=80" alt="Velvet Gloss">
+    <div class="hero-overlay"><h3>Bestseller<br>Velvet Gloss</h3><p>High-shine • Non-sticky • Shea + Vitamin E</p><div class="price-tag"><span><b>GH₵ 85</b> <small style="text-decoration:line-through;color:#888">GH₵ 110</small></span><button class="btn btn-pink" onclick="addToCart('Velvet Gloss',85)">Add +</button></div></div>
+  </div>
+</header>
+
+<section id="products">
+  <div class="section-head"><h2>Our Products</h2><p>Pick your favourite. Every product is made to keep your lips soft, hydrated and kissable.</p></div>
+  <div class="grid">
+    <div class="card"><div class="card-img"><span class="tag">BESTSELLER</span><img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=80" alt="Velvet Gloss"></div><div class="card-body"><h3>Velvet Gloss</h3><p>High-shine gloss, non-sticky. Shea butter + Vitamin E for all-day moisture and that glassy finish.</p><div class="card-foot"><span class="price">GH₵ 85</span><button class="add" onclick="addToCart('Velvet Gloss',85)">Add +</button></div></div></div>
+    <div class="card"><div class="card-img"><span class="tag">NEW</span><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80" alt="Lip Scrub"></div><div class="card-body"><h3>Lip Scrub - Sugar Rose</h3><p>Gentle sugar scrub that removes dead skin and leaves lips baby-soft, smooth and ready for gloss.</p><div class="card-foot"><span class="price">GH₵ 65</span><button class="add" onclick="addToCart('Lip Scrub - Sugar Rose',65)">Add +</button></div></div></div>
+    <div class="card"><div class="card-img"><span class="tag">BOLD</span><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80" alt="Matte Lipstick"></div><div class="card-body"><h3>Velvet Matte Lipstick</h3><p>Bold matte colour that doesn't crack or dry out your lips. Long-lasting, lightweight feel.</p><div class="card-foot"><span class="price">GH₵ 95</span><button class="add" onclick="addToCart('Velvet Matte Lipstick',95)">Add +</button></div></div></div>
+    <div class="card"><div class="card-img"><span class="tag">OVERNIGHT</span><img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80" alt="Lip Butter"></div><div class="card-body"><h3>Lip Butter - Overnight</h3><p>Deep overnight repair with shea + coconut oil. Wake up to soft, plump lips.</p><div class="card-foot"><span class="price">GH₵ 70</span><button class="add" onclick="addToCart('Lip Butter - Overnight',70)">Add +</button></div></div></div>
+    <div class="card"><div class="card-img"><span class="tag">HYDRATING</span><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80" alt="Lip Oil"></div><div class="card-body"><h3>Velvet Lip Oil</h3><p>Lightweight lip oil with jojoba + Vitamin E. Shine of a gloss, care of a balm. No stickiness.</p><div class="card-foot"><span class="price">GH₵ 75</span><button class="add" onclick="addToCart('Velvet Lip Oil',75)">Add +</button></div></div></div>
+    <div class="card"><div class="card-img"><span class="tag">GIFT SET</span><img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=800&q=80" alt="Gift Set"></div><div class="card-body"><h3>Velvet Kiss Gift Set</h3><p>Gloss + Scrub + Butter in one cute set. Perfect gift for her, bestie or yourself.</p><div class="card-foot"><span class="price">GH₵ 199</span><button class="add" onclick="addToCart('Velvet Kiss Gift Set',199)">Add +</button></div></div></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <div class="about-box">
+      <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=900&q=80" alt="About Velvet Kiss">
+      <h3>About Velvet Kiss</h3>
+      <p>Velvet Kiss started with one simple idea — every girl deserves lips that feel as good as they look.</p>
+      <p>We make luxury lip-care that is affordable, gentle on your lips, and made with love. From Accra to everywhere, our glosses and scrubs are becoming a must-have.</p>
+      <p>✅ Shea Butter + Coconut Oil + Vitamin E<br>✅ No harsh chemicals<br>✅ For all skin tones<br>✅ Delivery across Ghana</p>
+     <!-- FOUNDER CARD - WITH HER REAL PHOTO -->
+<div class="founder">
+  <div class="founder-avatar">
+    <img src="founder.jpg" alt="Engineer Sadiq Sawdatu Abdul-Rahman">
+  </div>
+  <div>
+    <b style="font-size:16px">Engineer Sadiq Sawdatu Abdul-Rahman</b><br>
+    <span style="color:var(--pink);font-weight:600;font-size:13px">Founder & CEO, Velvet Kiss</span><br>
+    <span style="color:var(--muted);font-size:13px">Engineer. Entrepreneur. Lip-care lover.<br>Building a luxury Ghanaian beauty brand, one velvet kiss at a time.</span><br>
+    <a href="mailto:blaqashsar18@gmail.com" style="color:var(--pink);font-weight:600;font-size:13px">📧 blaqashsar18@gmail.com</a> • <a href="https://instagram.com/sawdat.sa" target="_blank" style="color:var(--pink);font-weight:600;font-size:13px">@sawdat.sa</a>
+  </div>
+</div>
+          <b style="font-size:16px">Engineer Sadiq Sawdatu Abdul-Rahman</b><br>
+          <span style="color:var(--pink);font-weight:600;font-size:13px">Founder & CEO, Velvet Kiss</span><br>
+          <span style="color:var(--muted);font-size:13px">Engineer. Entrepreneur. Lip-care lover.<br>Building a luxury Ghanaian beauty brand, one velvet kiss at a time.</span><br>
+          <a href="mailto:blaqashsar18@gmail.com" style="color:var(--pink);font-weight:600;font-size:13px">📧 blaqashsar18@gmail.com</a> • <a href="https://instagram.com/sawdat.sa" target="_blank" style="color:var(--pink);font-weight:600;font-size:13px">@sawdat.sa</a>
+        </div>
+      </div>
+    </div>
+    <div class="about-box" style="background:linear-gradient(135deg,#e7549a,#8b5cf6);color:white">
+      <h3 style="color:white">Why Girls Love Us</h3><p style="color:#ffeef7">“My lips have never been this soft. The gloss is NOT sticky at all!” — Customer</p><p style="color:#ffeef7">“I use the scrub + butter every night. Best combo.” — Customer</p><div style="margin-top:18px;background:white;color:#2b1220;padding:16px;border-radius:16px"><b>Our Promise:</b><br>Soft lips in 7 days or your money back.</div>
+      <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=900&q=80" style="margin-top:16px" alt="Gloss">
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <div class="section-head"><h2>Place Your Order</h2><p>Fill the form — we will confirm on WhatsApp or Email.</p></div>
+  <div class="form-wrap">
+    <form class="form-card" onsubmit="placeOrder(event)">
+      <h3>Your Details</h3>
+      <label>Full Name</label><input id="name" required placeholder="e.g. Ama Serwaa">
+      <label>Phone / WhatsApp</label><input id="phone" required placeholder="e.g. 055 123 4567">
+      <label>Location / Delivery Area</label><input id="location" required placeholder="e.g. Accra - East Legon">
+      <label>Choose Product</label>
+      <select id="productSelect" onchange="quickAdd()"><option value="">-- Select to add --</option><option value="85|Velvet Gloss">Velvet Gloss - GH₵ 85</option><option value="65|Lip Scrub - Sugar Rose">Lip Scrub - GH₵ 65</option><option value="95|Velvet Matte Lipstick">Velvet Matte - GH₵ 95</option><option value="70|Lip Butter - Overnight">Lip Butter - GH₵ 70</option><option value="75|Velvet Lip Oil">Velvet Lip Oil - GH₵ 75</option><option value="199|Velvet Kiss Gift Set">Gift Set - GH₵ 199</option></select>
+      <label>Message / Notes</label><textarea id="notes" rows="3" placeholder="Shade, quantity, delivery time..."></textarea>
+      <button class="btn btn-pink" style="width:100%;margin-top:18px;padding:14px">Place Order via WhatsApp →</button>
+      <button type="button" class="btn btn-ghost" style="width:100%;margin-top:10px;padding:13px" onclick="orderByEmail()">Or Order via Email 📧</button>
+      <p style="font-size:12px;color:var(--muted);text-align:center;margin-top:10px">Orders go to Engineer Sadiq Sawdatu Abdul-Rahman</p>
+    </form>
+    <div class="info-card"><h3>Your Cart 🛒 <span id="cartCount">(0)</span></h3><div id="cartItems" style="margin-top:12px"><p style="color:var(--muted);font-size:14px">No items yet. Tap Add + on any product.</p></div><div class="total"><span>Total</span><span id="cartTotal">GH₵ 0</span></div><button class="btn btn-ghost" style="width:100%" onclick="clearCart()">Clear Cart</button><hr style="margin:18px 0;border:1px solid var(--line)"><h3>Contact Us</h3><p style="font-size:14px;color:var(--muted);line-height:1.8;margin-top:8px">👩🏾‍💼 <b style="color:var(--text)">Engineer Sadiq Sawdatu Abdul-Rahman</b><br>Founder & CEO<br>📍 Accra, Ghana<br>📧 <a href="mailto:blaqashsar18@gmail.com" style="color:var(--pink);font-weight:600">blaqashsar18@gmail.com</a><br>📱 WhatsApp: <a href="https://wa.me/233534563891" target="_blank" style="color:var(--pink);font-weight:600">0534563891</a><br>📸 Instagram: <a href="https://instagram.com/sawdat.sa" target="_blank" style="color:var(--pink);font-weight:600">@sawdat.sa</a><br>⏰ Mon - Sat, 8am - 8pm</p></div>
+  </div>
+</section>
+<footer>© 2026 Velvet Kiss • Founded by Engineer Sadiq Sawdatu Abdul-Rahman • Luxury Lip Care<br><a href="mailto:blaqashsar18@gmail.com" style="color:var(--pink)">blaqashsar18@gmail.com</a> • <a href="https://instagram.com/sawdat.sa" target="_blank" style="color:var(--pink)">@sawdat.sa</a> • Made with 💋 in Ghana</footer>
+<div class="toast" id="toast">Added to cart 💋</div>
+<script>
+let cart=[]; let total=0;
+function toggleTheme(){ document.body.classList.toggle('dark'); document.getElementById('themeBtn').textContent=document.body.classList.contains('dark')?'☀️':'🌙'; }
+function scrollToOrder(){ document.getElementById('order').scrollIntoView({behavior:'smooth'}); }
+function addToCart(name,price){ cart.push({name,price}); renderCart(); let t=document.getElementById('toast'); t.textContent=name+' added 💋'; t.style.display='block'; setTimeout(()=>t.style.display='none',1800); }
+function quickAdd(){ let v=document.getElementById('productSelect').value; if(!v) return; let [price,name]=v.split('|'); addToCart(name,Number(price)); }
+function renderCart(){ let el=document.getElementById('cartItems'); total=cart.reduce((s,i)=>s+i.price,0); document.getElementById('cartCount').textContent='('+cart.length+')'; document.getElementById('cartTotal').textContent='GH₵ '+total; if(cart.length===0){ el.innerHTML='<p style="color:var(--muted);font-size:14px">No items yet.</p>'; return; } el.innerHTML=cart.map(i=>'<div class="cart-line"><span>'+i.name+'</span><span>GH₵ '+i.price+'</span></div>').join(''); }
+function clearCart(){ cart=[]; renderCart(); }
+function placeOrder(e){ e.preventDefault(); let name=document.getElementById('name').value; let phone=document.getElementById('phone').value; let loc=document.getElementById('location').value; let notes=document.getElementById('notes').value; if(cart.length===0){ alert('Please add at least 1 product first!'); return; } let items=cart.map(i=>'- '+i.name+' (GH₵ '+i.price+')').join('%0A'); let msg='Hello Velvet Kiss! 💋%0A%0AMy name is '+encodeURIComponent(name)+'%0APhone: '+encodeURIComponent(phone)+'%0ALocation: '+encodeURIComponent(loc)+'%0A%0AOrder:%0A'+items+'%0A%0ATotal: GH₵ '+total+'%0A%0ANotes: '+encodeURIComponent(notes); window.open('https://wa.me/233534563891?text='+msg,'_blank'); alert('Opening WhatsApp... Send the message to confirm!'); }
+function orderByEmail(){ let name=document.getElementById('name').value||'Customer'; let phone=document.getElementById('phone').value||''; let loc=document.getElementById('location').value||''; let notes=document.getElementById('notes').value||''; if(cart.length===0){ alert('Please add at least 1 product first!'); return; } let items=cart.map(i=>'- '+i.name+' (GH₵ '+i.price+')').join('%0A'); let subject='New Velvet Kiss Order - '+name; let body='Hello Engineer Sadiq,%0A%0AMy name is '+encodeURIComponent(name)+'%0APhone: '+encodeURIComponent(phone)+'%0ALocation: '+encodeURIComponent(loc)+'%0A%0AOrder:%0A'+items+'%0A%0ATotal: GH₵ '+total+'%0A%0ANotes: '+encodeURIComponent(notes); window.location.href='mailto:blaqashsar18@gmail.com?subject='+encodeURIComponent(subject)+'&body='+body; }
+</script>
+</body>
+</html>
